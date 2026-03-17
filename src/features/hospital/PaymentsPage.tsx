@@ -90,7 +90,7 @@ export function PaymentsPage() {
               <CartesianGrid strokeDasharray="3 3" stroke="#f1f5f9" />
               <XAxis type="number" tick={{ fontSize: 12 }} stroke="#94a3b8" tickFormatter={v => `$${v}`} />
               <YAxis type="category" dataKey="name" tick={{ fontSize: 11 }} stroke="#94a3b8" width={140} />
-              <Tooltip formatter={(value: number) => formatCurrency(value)} />
+              <Tooltip formatter={(value) => formatCurrency(Number(value))} />
               <Bar dataKey="amount" fill="url(#revGrad)" radius={[0, 6, 6, 0]} />
               <defs>
                 <linearGradient id="revGrad" x1="0" y1="0" x2="1" y2="0">
